@@ -74,3 +74,11 @@
     find apps ros2 deployment docs -maxdepth 2 -type f | sort | sed -n '1,160p'
 
 板上运行所需的绝对路径、模型和密钥需要根据设备实际情况配置，不能直接照搬到另一台机器。
+
+## 2026-11-30 课程实现与测试
+
+[隔离实验源码、运行入口与验证边界](course-experiments/carmove-20261130/README.md)。正式课程测试由用户执行：3项阈值边界、8项存储、7条基本路径，以及1条含8检查点的真实浏览器流程；组间存在覆盖重叠。实测失败与回归均保留记录，未验证完整云端链路。
+
+![课程模拟抓拍复核界面](docs/screenshots/course-alert-review-mock.png)
+
+上图来自2026-11-29本地模拟接口的浏览器流程，使用合成人形图，不表示实车画面或性能。来源及版本见 [课程预览记录](docs/screenshots/course-preview.json)。

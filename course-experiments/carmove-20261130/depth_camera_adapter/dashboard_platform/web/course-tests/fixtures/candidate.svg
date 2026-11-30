@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#e9edf2"/>
+  <path d="M0 440H960 M160 0V540 M800 0V540" stroke="#d2dae4" stroke-width="3"/>
+  <circle cx="480" cy="200" r="62" fill="#64748b"/>
+  <path d="M360 430V340Q360 285 420 280H540Q600 285 600 340V430Z" fill="#64748b"/>
+  <rect x="402" y="122" width="156" height="165" fill="none" stroke="#d97706" stroke-width="6"/>
+  <rect x="402" y="83" width="196" height="37" fill="#d97706"/>
+  <text x="412" y="110" fill="white" font-family="Arial,sans-serif" font-size="25">head 0.44</text>
+  <text x="40" y="50" fill="#1e293b" font-family="Microsoft YaHei,Arial,sans-serif" font-size="27">课程测试抓拍（模拟图像）</text>
+  <text x="40" y="500" fill="#475569" font-family="Microsoft YaHei,Arial,sans-serif" font-size="24">仅用于网页交互验证，不代表真实模型识别结果</text>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "image": "course-alert-review-mock.png",
+  "captured_on": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "source": "本地模拟接口、合成SVG抓拍；助手执行浏览器回归",
+  "source_snapshot": "../../course-experiments/carmove-20261130/source-sha256.json",
+  "frontend_sha256": "b1f35e8f104878c78494dbbbaac8f9f62812917e6ff64e9ae1ff6b8d0e3d3238",
+  "limitations": "只说明模拟页面渲染；不证明实车在线、识别正确或性能验收"
+}

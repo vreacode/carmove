@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-11-30",
+  "purpose": "发现偏差；通过仅代表已覆盖输入未发现偏差",
+  "formal_operator": "用户",
+  "groups": [
+    {
+      "name": "confidence_boundary",
+      "date": "2026-11-29",
+      "passed": 3,
+      "seconds": 0.12,
+      "input": "模拟候选，临时SQLite"
+    },
+    {
+      "name": "alert_store",
+      "date": "2026-11-29",
+      "passed": 8,
+      "seconds": 0.23,
+      "input": "合成JPEG与候选，临时SQLite"
+    },
+    {
+      "name": "confirm_basis",
+      "date": "2026-11-30",
+      "passed": 7,
+      "seconds": 0.26,
+      "input": "7条基本路径，隔离临时存储"
+    },
+    {
+      "name": "live_browser",
+      "date": "2026-11-30",
+      "scenarios": 1,
+      "checkpoints_passed": 8,
+      "seconds": 44.6,
+      "input": "真实登录、视频、点云、已有告警及消息"
+    }
+  ],
+  "prior_failures": [
+    "登录后标题定位不适配实际界面",
+    "将待复核通知错误当作收件箱禁入项"
+  ],
+  "regression": "按业务要求修正测试设计后，用户完整重跑8个检查点通过；原失败记录保留在本地",
+  "not_verified": [
+    "云端完整链路",
+    "识别准确率",
+    "跨遮挡人员身份连续性",
+    "长时稳定性",
+    "多设备容量与视频端到端时延"
+  ],
+  "privacy": "不包含原始日志、账号配置、抓拍或录像",
+  "alert_store_sha256": "1e0539cd184597d2c97c3a1d48ec6ef8faadaaafb84740939952bed773dcd685"
+}
