@@ -1,7 +1,7 @@
 {
   ".gitattributes": "1b2dfccc6a806e165fbbfcf9f9addfc00dd7245cf01ed136b8cbf05c8ba242b5",
   ".gitignore": "f55da325c6325a27cee5e84d5f1cdc8b4b015314187296be33d49ce4bd9b8735",
-  "README.md": "53582c1101627c6a80b22daef3dc9433bc91f0d5f0224f8918f78348f0da8df5",
+  "README.md": "65f1dfd3e16679d4dbcb277472a8f141590e57ffef5a39e984f9deabb907fd35",
   "depth_camera_adapter/camera_rgb_bridge.py": "a150f3264b31fb6c110254e3fb30dfc54a1f97ab97b7623ad270979be0362b49",
   "depth_camera_adapter/dashboard_platform/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "depth_camera_adapter/dashboard_platform/agent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -120,10 +120,10 @@
   "depth_camera_adapter/vision/event_rules.py": "6d06b84c283342fac2ae1e5972124848a1c61892000f258eddc19359a60c4b80",
   "depth_camera_adapter/vision/helmet_events.py": "74d4a17b06c821c2db7894c5ad4fa6d5882391629adc65b9055482dc5094cf21",
   "depth_camera_adapter/vision/test_event_rules.py": "e88246f4ec9588ca72cdf7f9648bc4d6f02ebb4897360fb3b8ca51751f5861ea",
-  "edge-cloud-demo/README.md": "443bcd9a35fa4a8cbf5da517d3db166c56ff091b90d74471bd3a7cac3a387990",
+  "edge-cloud-demo/README.md": "7b1d83d59aa9cf5c353d2d5567a7c1a8d1cc852926982086497b815046243da6",
   "edge-cloud-demo/demo.py": "60f8d605a69333ccf7bad23ee0e5ff1d9277396bdcb2bec9237c1a25e521e8c8",
   "edge-cloud-demo/run.ps1": "46f6455a629ad470651cda33c540679e9501ed91ada91919f5d3e04fadcc7138",
   "edge-cloud-demo/test_demo.py": "c04de8e2c4057776dd006cdc4c360de06629da4e22a2bf66a0203330a71148f4",
-  "results-summary.json": "9bfac0b9950768f36da09152276e1667a5c447807b4c72a81ebf9175e8e7270d",
+  "results-summary.json": "327ceb6c2fd6896f75986cc5248ec60fe903aa6b6285de8cbf52d5515797eef4",
   "run-component-tests.sh": "2ee1e77cb36d7146660315e5175cae60c9d0b1d95f568e60dc7a65f521429b5b"
 }

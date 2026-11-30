@@ -10,6 +10,7 @@
 | 告警存储 | 用户 | 8 passed，0.23s | 正常、重复、异常等组件行为 |
 | confirm 基本路径 B1–B7 | 用户 | 7 passed，0.26s | 实际函数路径与输出 |
 | 实车浏览器 | 用户 | 1 流程、8 检查点通过，44.6s | 登录、视频、点云、看板、抓拍、收件箱、退出 |
+| 本机模拟云端链路 | 用户 | C01通过，31.186 ms | 单条模拟候选，经HTTP入库并读回 |
 
 以上用例存在重叠，不应相加为互不重复的业务场景数。测试以发现问题为目的；通过仅表示已覆盖场景未发现偏差。前两次实车浏览器运行暴露标题定位和消息通知预期两项测试设计问题，修正后由用户回归；原失败不删除。统计摘要见 [results-summary.json](results-summary.json)。原始截图、逐例结果、录像和完整报告留在本地，不公开上传。
 
@@ -38,10 +39,10 @@ COURSE_PYTHON="$PWD/.venv/bin/python" bash run-component-tests.sh
 
 ## 报告与边界
 
-[公开报告与可编辑 LaTeX](https://github.com/vreacode/cloud-edge-security-system/tree/course-20261130-testing/docs/carmove-course-20261130)。完整边缘到云端链路、识别精度和长期稳定性仍未验收；三台终端照片只支持同时查看的现场事实，房间连接延迟不是视频端到端延迟。
+[公开报告与可编辑 LaTeX](https://github.com/vreacode/cloud-edge-security-system/tree/course-20261130-testing/docs/carmove-course-20261130)。已补充单条本机模拟链路；独立云端AI、真实跨机器链路、识别精度和长期稳定性仍未验收；三台终端照片只支持同时查看的现场事实，房间连接延迟不是视频端到端延迟。
 
 发布处理：文本以 LF 保存，并清理部分文件行尾空格；核心 `alerts.py` 和七条基本路径测试保持原始 SHA-256，未改业务逻辑。`source-sha256.json` 校验的是 Git 保存的公开快照字节。
 
-## 下一步：最小模拟云端链路
+## 本机模拟云端链路记录
 
-[一条事件的 HTTP 接收、告警入库与读回脚本](edge-cloud-demo/README.md)。这是同机模拟，复用既有存储逻辑，不运行真实AI，不连接小车或公网。用户正式执行结果尚未取得，未计为已通过。
+[一条事件的 HTTP 接收、告警入库与读回脚本](edge-cloud-demo/README.md)。这是同机模拟，复用既有存储逻辑，不运行真实AI，不连接小车或公网。用户14:18执行C01通过，形成1条告警，单次31.186 ms；请求、接收、SQLite、源码哈希、日志与截图已核对。

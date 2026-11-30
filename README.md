@@ -77,10 +77,10 @@
 
 ## 2026-11-30 课程实现与测试
 
-[隔离实验源码、运行入口与验证边界](course-experiments/carmove-20261130/README.md)。正式课程测试由用户执行：3项阈值边界、8项存储、7条基本路径，以及1条含8检查点的真实浏览器流程；组间存在覆盖重叠。实测失败与回归均保留记录，未验证完整云端链路。
+[隔离实验源码、运行入口与验证边界](course-experiments/carmove-20261130/README.md)。正式课程测试由用户执行：3项阈值边界、8项存储、7条基本路径，以及1条含8检查点的真实浏览器流程；组间存在覆盖重叠。实测失败与回归均保留记录，另已补充单条本机模拟事件链路；独立云端AI及真实跨机器联调仍未验证。
 
 ![课程模拟抓拍复核界面](docs/screenshots/course-alert-review-mock.png)
 
 上图来自2026-11-29本地模拟接口的浏览器流程，使用合成人形图，不表示实车画面或性能。来源及版本见 [课程预览记录](docs/screenshots/course-preview.json)。
 
-已补充[最小模拟云端链路脚本](course-experiments/carmove-20261130/edge-cloud-demo/README.md)，用户正式执行待留证；暂不计入上述实测结果。
+已补充[最小模拟云端链路脚本与结果](course-experiments/carmove-20261130/edge-cloud-demo/README.md)：用户执行C01通过，单条模拟事件经HTTP形成1条告警并读回，31.186 ms；不是公网或云端AI性能验收。
