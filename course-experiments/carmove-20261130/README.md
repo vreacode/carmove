@@ -46,3 +46,7 @@ COURSE_PYTHON="$PWD/.venv/bin/python" bash run-component-tests.sh
 ## 本机模拟云端链路记录
 
 [一条事件的 HTTP 接收、告警入库与读回脚本](edge-cloud-demo/README.md)。这是同机模拟，复用既有存储逻辑，不运行真实AI，不连接小车或公网。用户14:18执行C01通过，形成1条告警，单次31.186 ms；请求、接收、SQLite、源码哈希、日志与截图已核对。
+
+## 结项新增：独立真实AI复核
+
+见 [最小复核模块](cloud-ai-review/README.md) 和 [实测摘要](cloud-ai-review/measured-summary.json)。小车与电脑分别使用既有helmet.pt独立推理，真实候选经P2WLAN上的SSH/SCP传送，再由电脑本机HTTP提交FastAPI、形成独立SQLite告警并读回。内容正确性通过，传输至读回2036.418ms未达自定2000ms目标。直接HTTP推送超时；本次不是持续自动云端集成，不证明识别准确率提升。原C01及正式测试保留，未操作原监控数据库。

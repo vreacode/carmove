@@ -1,7 +1,16 @@
 {
   ".gitattributes": "1b2dfccc6a806e165fbbfcf9f9addfc00dd7245cf01ed136b8cbf05c8ba242b5",
   ".gitignore": "f55da325c6325a27cee5e84d5f1cdc8b4b015314187296be33d49ce4bd9b8735",
-  "README.md": "65f1dfd3e16679d4dbcb277472a8f141590e57ffef5a39e984f9deabb907fd35",
+  "README.md": "51bd4928a3124d7ce4518d295de087ee549107743c04fff44b58b1c445805ede",
+  "cloud-ai-review/.gitignore": "2a2b8f9aaf63368777e43325d69f668bb6f414bc88251b03e010048816d44a1d",
+  "cloud-ai-review/README.md": "7cc8c956955e41280a47461e346a658150c47bc105d87be95f5deb4aae406516",
+  "cloud-ai-review/edge_send.py": "fbd0ba6e11d283b6b1ec94a2e28abc71e234b8bae5861479ec5b9929179321cf",
+  "cloud-ai-review/measured-summary.json": "5646b410602bd31793db1a4fded8d1aab57ba22ada21cd0dbdab047214dc68e7",
+  "cloud-ai-review/relay_review.py": "e123c814e8d612c65244a21902b02168b1b1ddfdbd88c6b289183614d43114bf",
+  "cloud-ai-review/requirements.txt": "56ac1b5a432ed8cea86ba37c093a5c3d7c2e35c8947651005b17ddd0741fefae",
+  "cloud-ai-review/review_service.py": "eb43f9a48d35295f61645a49b1f0fafdc93d80a7e650933443c84c5b67569e43",
+  "cloud-ai-review/test_review.py": "637c7f28d6ec9816b749715baffe55c73568946f7bb17c7d4de8b57bcb1b464c",
+  "cloud-ai-review/yolo_inference.py": "9123fc586abfe2d3b794d00f847f6129b941d6f803e2be3e38e96de9e2cc4c9b",
   "depth_camera_adapter/camera_rgb_bridge.py": "a150f3264b31fb6c110254e3fb30dfc54a1f97ab97b7623ad270979be0362b49",
   "depth_camera_adapter/dashboard_platform/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "depth_camera_adapter/dashboard_platform/agent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -124,6 +133,6 @@
   "edge-cloud-demo/demo.py": "60f8d605a69333ccf7bad23ee0e5ff1d9277396bdcb2bec9237c1a25e521e8c8",
   "edge-cloud-demo/run.ps1": "46f6455a629ad470651cda33c540679e9501ed91ada91919f5d3e04fadcc7138",
   "edge-cloud-demo/test_demo.py": "c04de8e2c4057776dd006cdc4c360de06629da4e22a2bf66a0203330a71148f4",
-  "results-summary.json": "327ceb6c2fd6896f75986cc5248ec60fe903aa6b6285de8cbf52d5515797eef4",
+  "results-summary.json": "268e714d789394fcbf42e048d2ba8220d89bad5d505a056c60193943d07de27a",
   "run-component-tests.sh": "2ee1e77cb36d7146660315e5175cae60c9d0b1d95f568e60dc7a65f521429b5b"
 }

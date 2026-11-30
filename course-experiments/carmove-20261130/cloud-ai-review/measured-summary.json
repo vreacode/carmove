@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-11-30T11:34:58.542542+00:00",
+  "finished_at": "2026-11-30T11:35:00.686303+00:00",
+  "transport": "real P2WLAN SSH/SCP, then PC-local HTTP multipart to independent FastAPI",
+  "direct_car_http_push": "not verified; TCP connection timed out despite temporary allow rule",
+  "edge": {
+    "label": "head",
+    "conf": 0.9057787656784058,
+    "bbox": [
+      257.0,
+      62.0,
+      331.0,
+      158.0
+    ]
+  },
+  "edge_inference_ms": 1080.071,
+  "cloud_inference_ms": 211.439,
+  "server_ms": 243.854,
+  "scp_ms": 1736.326,
+  "pc_http_review_readback_ms": 297.831,
+  "transfer_review_readback_ms": 2036.418,
+  "capture_to_result_wall_ms_including_troubleshooting": 151846.449,
+  "expected": {
+    "conclusion": "confirmed",
+    "label": "head",
+    "alert_rows": 1,
+    "review_mode": "auto"
+  },
+  "actual": {
+    "conclusion": "confirmed",
+    "label": "head",
+    "alert_rows": 1,
+    "review_mode": "auto"
+  },
+  "passed": true,
+  "transfer_timeliness_passed": false,
+  "privacy": "public source omits personal names, photos, access tokens, raw logs and databases",
+  "weights_sha256": "aa1563af00d971e4e6d8087b0d36750d2fb4c9f04e7cb1f3129fad0e3c91d806"
+}
