@@ -41,3 +41,7 @@ COURSE_PYTHON="$PWD/.venv/bin/python" bash run-component-tests.sh
 [公开报告与可编辑 LaTeX](https://github.com/vreacode/cloud-edge-security-system/tree/course-20261130-testing/docs/carmove-course-20261130)。完整边缘到云端链路、识别精度和长期稳定性仍未验收；三台终端照片只支持同时查看的现场事实，房间连接延迟不是视频端到端延迟。
 
 发布处理：文本以 LF 保存，并清理部分文件行尾空格；核心 `alerts.py` 和七条基本路径测试保持原始 SHA-256，未改业务逻辑。`source-sha256.json` 校验的是 Git 保存的公开快照字节。
+
+## 下一步：最小模拟云端链路
+
+[一条事件的 HTTP 接收、告警入库与读回脚本](edge-cloud-demo/README.md)。这是同机模拟，复用既有存储逻辑，不运行真实AI，不连接小车或公网。用户正式执行结果尚未取得，未计为已通过。

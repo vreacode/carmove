@@ -82,3 +82,5 @@
 ![课程模拟抓拍复核界面](docs/screenshots/course-alert-review-mock.png)
 
 上图来自2026-11-29本地模拟接口的浏览器流程，使用合成人形图，不表示实车画面或性能。来源及版本见 [课程预览记录](docs/screenshots/course-preview.json)。
+
+已补充[最小模拟云端链路脚本](course-experiments/carmove-20261130/edge-cloud-demo/README.md)，用户正式执行待留证；暂不计入上述实测结果。
